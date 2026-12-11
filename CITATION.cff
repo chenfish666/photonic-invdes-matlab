@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "photonic-invdes-matlab: MATLAB FDTD/FDFD solvers and adjoint inverse design for passive photonic devices"
+authors:
+  - name: "chenfish666"
+version: "1.0.0"
+date-released: "2026-12-11"
+license: MIT
+repository-code: "https://github.com/chenfish666/photonic-invdes-matlab"
+keywords:
+  - FDTD
+  - FDFD
+  - adjoint method
+  - inverse design
+  - topology optimization
+  - silicon photonics
+  - grating coupler
+  - MATLAB
+  - CUDA

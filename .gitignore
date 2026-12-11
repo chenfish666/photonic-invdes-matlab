@@ -1,0 +1,14 @@
+# MATLAB
+*.asv
+*.autosave
+# compiled CUDA core (build per machine with fd3_buildCoreMex)
+*.mexa64
+*.mexw64
+*.mexmaca64
+*.mexmaci64
+# run directories created by startRun and large exports
+runs/
+*.vti
+*.vtp
+# local input files of the grating-coupler example
+examples/grating_coupler/data/
